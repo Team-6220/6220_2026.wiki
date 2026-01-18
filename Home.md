@@ -12,11 +12,11 @@
 * [Zero to Programming](https://github.com/Team-6220/6220_2025/wiki/Zero-to-Programming): Step-by-step guide to becoming a 6220 programmer
 
 ### Software Subsystems
-* Auto
-* Climber
-* Intake
-* Shooter
-* Vision
+* [Auto](https://github.com/Team-6220/6220_2026/wiki/Auto)
+* [Climber](https://github.com/Team-6220/6220_2026/wiki/Climber)
+* [Intake](https://github.com/Team-6220/6220_2026/wiki/Intake)
+* [Shooter](https://github.com/Team-6220/6220_2026/wiki/Shooter)
+* [Vision](https://github.com/Team-6220/6220_2026/wiki/Vision)
 
 ### Git Workflow
 * [Git Workflow](https://github.com/Team-6220/6220_2025/wiki/6220_2025-Git-Workflow): Instructions for submitting code changes to the robot software.
