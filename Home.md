@@ -17,6 +17,7 @@
 ### Software Subsystems
 * [Auto](https://github.com/Team-6220/6220_2026/wiki/Auto)
 * [Climber](https://github.com/Team-6220/6220_2026/wiki/Climber)
+* [Drive](https://github.com/Team-6220/6220_2026/wiki/Drive)
 * [Intake](https://github.com/Team-6220/6220_2026/wiki/Intake)
 * [Shooter](https://github.com/Team-6220/6220_2026/wiki/Shooter)
 * [Vision](https://github.com/Team-6220/6220_2026/wiki/Vision)
