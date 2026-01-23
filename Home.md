@@ -25,3 +25,5 @@
 ### Other Links
 * [Software 101 Slides](https://docs.google.com/presentation/d/1EbzjLLtB3FjUQma-jc5IIy3q8Me_I4y97stEkOWCQmc/edit?slide=id.g366cfa6eb3a_0_0#slide=id.g366cfa6eb3a_0_0):  Summer Robotics Camp 2025, software presentation slides.
 * [All other software resources](https://docs.google.com/document/d/1PhdgW_BXrYpx1FcYcolOTJTrU14Aw_eQdzMzXUORtNU/edit?tab=t.0) contains additional resources that may not be on this wiki. A lot is overlap
+* [Cranberry Alarm 2026 Ri3D](https://www.chiefdelphi.com/t/cranberry-alarm-2026-ri3d/509306): Our intake and hopper are based on this bot.
+* [WCP 2026 CC](https://www.chiefdelphi.com/t/wcp-2026-cc-big-dumper/512200): Our shooter is based on this bot, and we'll have a similar climber.
