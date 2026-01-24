@@ -14,7 +14,7 @@
 * [WPILib](https://github.com/wpilibsuite): WPILib source code and documentation
 * [Google Coding Style Guide](https://google.github.io/styleguide/javaguide.html):  Google coding style documentation.
 
-### Software Subsystems
+### Software Subsystem Resources
 * [Auto](https://github.com/Team-6220/6220_2026/wiki/Auto)
 * [Climber](https://github.com/Team-6220/6220_2026/wiki/Climber)
 * [Drive](https://github.com/Team-6220/6220_2026/wiki/Drive)
