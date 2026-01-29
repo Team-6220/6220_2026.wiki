@@ -13,7 +13,7 @@
 * [Git Workflow](https://github.com/Team-6220/6220_2026/wiki/6220_2026-Git-Workflow): Instructions for submitting code changes to the robot software.
 * [WPILib](https://github.com/wpilibsuite): WPILib source code and documentation
 * [Google Coding Style Guide](https://google.github.io/styleguide/javaguide.html):  Google coding style documentation.
-* [Mechanical Advantage Code Analysis and Design Guidelines](https://github.com/Mechanical-Advantage/RobotCode2026Public/tree/main)
+* [Mechanical Advantage Code Analysis and Design Guidelines](https://docs.google.com/document/d/1rsGHSbQ_SqWbSuwqatgiC3ucd46Bd3VX-WEEV58KOGg/edit?tab=t.11x7tyx9ryal)
 
 ### Software Subsystem Resources
 * [Auto](https://github.com/Team-6220/6220_2026/wiki/Auto)
