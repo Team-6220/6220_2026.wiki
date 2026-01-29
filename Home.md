@@ -6,7 +6,7 @@
 * **Climber**: [Kaleb](https://github.com/snoodledoodledong), [Zach](https://github.com/ZacharyC6220), Zubin
 * **Intake**: [Alex](https://github.com/WarmCrispyYogurt), [Gavin](https://github.com/gleehj07)
 * **Shooter**: [Logan](https://github.com/orgs/Team-6220/people/nag0ledu), [Manas](https://github.com/manasbrawlhalla), Zubin
-* **Vision**: [Nathan](https://github.com/tokutofu), [Gavin](https://github.com/gleehj07), Kaiden, [Zach](https://github.com/ZacharyC6220)
+* **Vision**: [Nathan](https://github.com/tokutofu), [Gavin](https://github.com/gleehj07), [Kaiden](https://github.com/KaidenKarapogosian), [Zach](https://github.com/ZacharyC6220)
 
 ### General Programming Resources
 * [Zero to Programming](https://github.com/Team-6220/6220_2025/wiki/Zero-to-Programming): Step-by-step guide to becoming a 6220 programmer
