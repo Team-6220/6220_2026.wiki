@@ -13,7 +13,7 @@
 * [Git Workflow](https://github.com/Team-6220/6220_2026/wiki/6220_2026-Git-Workflow): Instructions for submitting code changes to the robot software.
 * [WPILib](https://github.com/wpilibsuite): WPILib source code and documentation
 * [Google Coding Style Guide](https://google.github.io/styleguide/javaguide.html):  Google coding style documentation.
-* [Robot Programming Guidelines](https://docs.google.com/document/d/1CstEgENgADxKOtCsWAYpbbxjQBEyFcSHaOK19vQyX8I/edit?usp=sharing)
+* [Robot Programming Guidelines](https://docs.google.com/document/d/1CstEgENgADxKOtCsWAYpbbxjQBEyFcSHaOK19vQyX8I/edit?usp=sharing): Everyone should read this!
 
 ### Software Subsystem Resources
 * [Auto](https://github.com/Team-6220/6220_2026/wiki/Auto)
