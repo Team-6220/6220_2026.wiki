@@ -15,6 +15,7 @@
 * [WPILib](https://github.com/wpilibsuite): WPILib source code and documentation
 * [Google Coding Style Guide](https://google.github.io/styleguide/javaguide.html):  Google coding style documentation.
 * [Robot Programming Guidelines](https://docs.google.com/document/d/1CstEgENgADxKOtCsWAYpbbxjQBEyFcSHaOK19vQyX8I/edit?usp=sharing): Everyone should read this!
+* [GitHub Co-Pilot](https://github.com/settings/education/benefits):  Students get GitHub's Co-Pilot AI assistant for FREE!  Apply here.
 
 ### Software Subsystem Resources
 * [Auto](https://github.com/Team-6220/6220_2026/wiki/Auto)
