@@ -19,6 +19,9 @@ All code changes are initiated by creating an Issue.  The issue is used to creat
 
 ![RoboticsGitFlow_v3_1](https://github.com/user-attachments/assets/f995168b-7b6a-4c63-93d6-77d37377a8e4)
 
+
+***
+
 # Updating the "dev" Branch
 The 6220 software uses the following procedure for checking changes into the "**dev**" branch:
 
@@ -89,6 +92,9 @@ The 6220 software uses the following procedure for checking changes into the "**
    * All your changes will be squashed into a single commit.
    * **Note**: Avoid making multiple pull requests from a single "**Issue-specific-branch**". If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
+
+***
+
 # Collaborating on an "Issue-specific-branch"
 Sometimes, you may want to collaborate with other programmers on an "**Issue-specific-branch**". You can do this by pushing your changes, but not doing a pull request. Use the following procedure:
 
@@ -107,6 +113,9 @@ Sometimes, you may want to collaborate with other programmers on an "**Issue-spe
    * In VSCode, click the branch icon (in the lower left corner) and select the **"Issue-specific-branch"** in the drop down menu.
    * If the **"Issue-specific-branch"** isn't there, select the **dev** branch, then click on the "Refresh" icon (top left of window).  Then try to select the **"Issue-specific-branch"** again.
 
+
+***
+
 # Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
 1. Perform **system test** with "**dev**" branch on the competition robot.
@@ -119,6 +128,9 @@ The 6220 software uses the following procedure for checking changes into the "**
 3. **Test before committing** – Ensure your changes work and don’t break existing code.
 4. **Keep history clean** - Avoid committing debug/temporary code.  Consider squashing commits before merging.
 5. **Write clear, concise commit messages** – Use imperative mood (e.g., "Add PID filter to Elevator motor control", "Clean up comments in Constants.java").
+
+
+***
 
 # Notes
 
