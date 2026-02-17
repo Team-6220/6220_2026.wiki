@@ -53,6 +53,24 @@ The 6220 software uses the following procedure for checking changes into the "**
      git fetch origin
      git rebase origin/dev
 ```
+
+### 6.1. If the rebase succeeds, go to step 7.  If the rebase fails and you're unsure how to do it, you can abort the rebase and create a new branch.
+   * In VSCode, go to the TERMINAL window (bottom right) and do the following:
+```
+     git rebase --abort
+```
+   * In GitHub, open your Issue
+   * Click on the gear symbol next to "Development" and then click on "**create a branch**"
+   * Add a version number to the suggested branch name (e.g. "**Issue-specific-branch-v2**")
+   * Click on [`Create branch`] button.
+   * In VSCode, go to the TERMINAL window (bottom right) and do the following:
+```
+     git fetch origin
+     git checkout <Issue-specific-branch-v2>
+```
+   * In VSCode, add your changes to **Issue-specific-branch-v2** and test it.
+   * Redo steps 5 and 6.
+
 ### 7. Unit test your changes.
 ### 8. Push your changes.
 ```
