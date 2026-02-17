@@ -12,7 +12,7 @@ The "**main**" branch is meant to contain competition ready software.  The code 
 The "**dev**" branch is meant to contain working, **unit tested** code.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "**dev**" branch is updated by **unit testing** an **Issue specific branch**, then merging it to "**dev**" if all tests pass.
 
 ## Issue specific branches
-**Issue specific branches** are used to develop and test code changes.  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "**dev**" branch, the code must be cleaned up and unit tested.
+**Issue specific branches** are used to develop and test code changes.  These branches are also called "feature branches".  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "**dev**" branch, the code must be cleaned up and unit tested.
 
 # Code Change Workflow
 All code changes are initiated by creating an Issue.  The issue is used to create "**Issue-specific-branches**", where code changes can be developed and tested.  The code changes are then propagated to the "**dev**" and "**main**" branches.  An overview of the process is shown below.
@@ -47,29 +47,23 @@ The 6220 software uses the following procedure for checking changes into the "**
 - **NOTE**: If you want to stage all the changed files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git staging interactively.
 - **NOTE**: You should have good commit messages. For how to write good commit messages, look [here](https://github.com/Team-6220/6220_2025/wiki/Reference-%E2%80%90%E2%80%90-Git-commit-standards)
 
-### 6. Rebase your "**Issue-specific-branch**" (if necessary)
+### 6. Rebase your "**Issue-specific-branch**" (if necessary).
    * If the "**dev**" branch has changed while you were working, then rebase your "**Issue-specific-branch**" first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
 ```
      git fetch origin
      git rebase origin/dev
 ```
 
-### 6.1. If the rebase succeeds, go to step 7.  If the rebase fails and you're unsure how to do it, you can abort the rebase and create a new branch.
-   * In VSCode, go to the TERMINAL window (bottom right) and do the following:
-```
-     git rebase --abort
-```
-   * In GitHub, open your Issue
-   * Click on the gear symbol next to "Development" and then click on "**create a branch**"
-   * Add a version number to the suggested branch name (e.g. "**Issue-specific-branch-v2**")
-   * Click on [`Create branch`] button.
-   * In VSCode, go to the TERMINAL window (bottom right) and do the following:
-```
-     git fetch origin
-     git checkout <Issue-specific-branch-v2>
-```
-   * In VSCode, add your changes to **Issue-specific-branch-v2** and test it.
-   * Redo steps 5 and 6.
+> ### If the rebase succeeds, go to step 7.  If the rebase fails and you're unsure how to do it, you can abort the rebase and create a new branch instead.
+>    * In VSCode, go to the TERMINAL window (bottom right) and do the following to abort the rebase:
+> ```
+>      git rebase --abort
+> ```
+>    * In GitHub, open your Issue.
+>    * Click on the gear symbol next to "Development" and then click on "**create a branch**".
+>    * Add a version number to the suggested branch name (e.g. "**Issue-specific-branch-v2**").
+>    * Click on [`Create branch`] button.
+>    * Redo steps 3 through 6 using "**Issue-specific-branch-v2**".
 
 ### 7. Unit test your changes.
 ### 8. Push your changes.
@@ -86,12 +80,12 @@ The 6220 software uses the following procedure for checking changes into the "**
      Fixes #123
 ```
    * Click on [`Create pull request`].
-   * **IMPORTATANT**: If you want to cancel your pull request, you **MUST** do so **BEFORE** Sam does the merge to "**dev**".  Once the merge to "**dev**" is complete, you must create a new Issue to fix any remaining problems.  Click on [`Close pull request`] to cancel.
+   * **IMPORTATANT**: If you want to cancel your pull request, you **MUST** do so **BEFORE** an approver does the merge to "**dev**".  Once the merge to "**dev**" is complete, you must create a new Issue to fix any remaining problems.  Click on [`Close pull request`] to cancel.
    * **Note**: If you created the branch from an issue, the issue will be automatically linked. If no issue is linked, you can always go to the right and link with the issue under "Development" section.
 ### 10. The **2025-reviewers** team is automatically assigned to review your pull request.
    * One of the **2025-reviewers** team will need to approve the pull request before it can be merged to "**dev**".
    * Optional: You can add additional reviewers if you want specific people to review it as well.
-### 11. Sam will click on [`Squash and merge`] to merge your changes to "**dev**".
+### 11. The approver will click on [`Squash and merge`] to merge your changes to "**dev**".
    * All your changes will be squashed into a single commit.
    * **Note**: Avoid making multiple pull requests from a single "**Issue-specific-branch**". If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
