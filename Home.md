@@ -12,6 +12,7 @@
 ### General Programming Resources
 * [Zero to Programming](https://github.com/Team-6220/6220_2025/wiki/Zero-to-Programming): Step-by-step guide to becoming a 6220 programmer
 * [Git Workflow](https://github.com/Team-6220/6220_2026/wiki/6220_2026-Git-Workflow): Instructions for submitting code changes to the robot software.
+* [Unit Testing & Debug Logging](https://github.com/Team-6220/6220_2026/wiki/Unit-Testing-and-Debug-Logging): Guide to producing more reliable code
 * [WPILib](https://github.com/wpilibsuite): WPILib source code and documentation
 * [Google Coding Style Guide](https://google.github.io/styleguide/javaguide.html):  Google coding style documentation.
 * [Robot Programming Guidelines](https://docs.google.com/document/d/1CstEgENgADxKOtCsWAYpbbxjQBEyFcSHaOK19vQyX8I/edit?usp=sharing): Everyone should read this!
