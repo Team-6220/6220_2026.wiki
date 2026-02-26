@@ -339,4 +339,3 @@ Teach students to climb this ladder instead of guessing:
 4. If a bug is found, add a test that would have caught it.
 
 ---
-
