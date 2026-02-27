@@ -15,7 +15,7 @@
 * [Unit Testing & Debug Logging](https://github.com/Team-6220/6220_2026/wiki/Unit-Testing-and-Debug-Logging): Guide to producing more reliable code
 * [WPILib](https://github.com/wpilibsuite): WPILib source code and documentation
 * [Google Coding Style Guide](https://google.github.io/styleguide/javaguide.html):  Google coding style documentation.
-    > Please take some time to read [these sections](https://docs.google.com/document/d/1PhdgW_BXrYpx1FcYcolOTJTrU14Aw_eQdzMzXUORtNU/edit?tab=t.khrtzjd25yrx) because we do use Google java format for naming and foramtting. Know this help greatly with readibility & for other people to help you debug.
+    > Please take some time to read [these sections](https://docs.google.com/document/d/1PhdgW_BXrYpx1FcYcolOTJTrU14Aw_eQdzMzXUORtNU/edit?tab=t.khrtzjd25yrx) because we do use Google java format for naming and foramtting. Knowing this help greatly with readibility and makes it a lot easier when other people are looking at your code.
 * [Robot Programming Guidelines](https://docs.google.com/document/d/1CstEgENgADxKOtCsWAYpbbxjQBEyFcSHaOK19vQyX8I/edit?usp=sharing): Everyone should read this!
 * [GitHub Co-Pilot](https://github.com/settings/education/benefits):  Students get GitHub's Co-Pilot AI assistant for FREE!  Apply here.
 
