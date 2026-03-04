@@ -15,6 +15,9 @@ The "**dev**" branch is meant to contain working, **unit tested** code.  The cod
 **Issue specific branches** are used to develop and test code changes.  These branches are also called "feature branches".  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "**dev**" branch, the code must be cleaned up and unit tested.
 
 # Code Change Workflow
+
+**Rebase often and look for overwrites early!!!** If you find overwrite, you should try to fix it on the spot.
+
 All code changes are initiated by creating an Issue.  The issue is used to create "**Issue-specific-branches**", where code changes can be developed and tested.  The code changes are then propagated to the "**dev**" and "**main**" branches.  An overview of the process is shown below.
 
 ![RoboticsGitFlow_v3_1](https://github.com/user-attachments/assets/f995168b-7b6a-4c63-93d6-77d37377a8e4)
