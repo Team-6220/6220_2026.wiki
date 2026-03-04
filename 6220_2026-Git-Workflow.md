@@ -14,10 +14,10 @@ The "**dev**" branch is meant to contain working, **unit tested** code.  The cod
 ## Issue specific branches
 **Issue specific branches** are used to develop and test code changes.  These branches are also called "feature branches".  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "**dev**" branch, the code must be cleaned up and unit tested.
 
+
+***
+
 # Code Change Workflow
-
-**Rebase often and look for overwrites early!!!** If you find overwrite, you should try to fix it on the spot.
-
 All code changes are initiated by creating an Issue.  The issue is used to create "**Issue-specific-branches**", where code changes can be developed and tested.  The code changes are then propagated to the "**dev**" and "**main**" branches.  An overview of the process is shown below.
 
 ![RoboticsGitFlow_v3_1](https://github.com/user-attachments/assets/f995168b-7b6a-4c63-93d6-77d37377a8e4)
@@ -125,12 +125,48 @@ The 6220 software uses the following procedure for checking changes into the "**
 2. If all tests pass, do a pull request to merge the "**dev**" branch into the "**main**" branch.
 3. Click on [`Merge commits`] to do the merge.
 
+
+***
+
 # Best Practices for Preparing a Commit for a Pull Request
 1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune Elevator PID filter", not "Get robot working").
 2. **Stage intentionally** – Selectively stage files to control what’s included.
 3. **Test before committing** – Ensure your changes work and don’t break existing code.
 4. **Keep history clean** - Avoid committing debug/temporary code.  Consider squashing commits before merging.
 5. **Write clear, concise commit messages** – Use imperative mood (e.g., "Add PID filter to Elevator motor control", "Clean up comments in Constants.java").
+
+
+***
+
+# Working on Your **Issue specific branch**
+##Updating your **issue specific branch**
+You should update your **issue specific branch** if they have been out for a long time (1+ week), or if dev has new commits/changes.
+
+You can update it in two ways:
+1. Rebase, see step 6 in "Upddating the dev branch".
+2. Merge
+You can merge by running the following lines of code, assuming you're on your feature branch
+```
+git fetch origin
+git merge origin/dev
+```
+For more detail in merging, checkout [this](https://www.youtube.com/watch?v=XX-Kct0PfFc) tutorial.
+
+### When to merge and when to rebase?
+Rebase if your branch isn't too diverged (different) from dev. Merge when you're in a hot mess.
+
+Merge is safer because it combines everything automatically and force you to look at things that doesn't combine.
+
+Rebase is less safe because it _overwrites_ your latest commit on top of dev and force you to look at things that it can't resolve.
+
+The benefit of rebase is that it looks more linear in the history, which is useful for debugging.
+
+## Things to keep in mind when working on your **issue specific branch**
+1. Only change things that's related to your issue, if you see something's wrong (even if it's very tiny), make an issue
+> Reason: if you change things that doesn't need to be changed, e.g. naming in RobotContainer, rebasing/merging will be disasterous
+2. (Especially after you rebase) Don't touch other people's code, if you have any confusion, reach out to the person who changed them and make a new issue!
+You will see code that's new, don't change them.
+> Reason: You have work that dev doesn't have, and if you chagned stuff that's not yours, it will make combining everything down the line a lot more complicated.
 
 
 ***
