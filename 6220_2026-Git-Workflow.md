@@ -161,6 +161,8 @@ Rebase is less safe because it _overwrites_ your latest commit on top of dev and
 
 The benefit of rebase is that it looks more linear in the history, which is useful for debugging.
 
+**Note:** We try to avoid merging as much as possible, because with the amount of branchs active, if we always do the safer merge, our history will be harder to trace.
+
 ## Things to keep in mind when working on your **issue specific branch**
 1. Only change things that's related to your issue, if you see something's wrong (even if it's very tiny), make an issue
 > Reason: if you change things that doesn't need to be changed, e.g. naming in RobotContainer, rebasing/merging will be disasterous
