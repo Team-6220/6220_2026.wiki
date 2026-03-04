@@ -139,7 +139,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 ***
 
 # Working on Your **Issue specific branch**
-##Updating your **issue specific branch**
+## Updating your **issue specific branch**
 You should update your **issue specific branch** if they have been out for a long time (1+ week), or if dev has new commits/changes.
 
 You can update it in two ways:
