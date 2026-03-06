@@ -6,7 +6,7 @@
 * **Climber**: [Kaleb](https://github.com/snoodledoodledong), [Zach](https://github.com/ZacharyC6220), Zubin
 * **Intake**: [Alex](https://github.com/WarmCrispyYogurt), [Gavin](https://github.com/gleehj07)
 * **Shooter**: [Logan](https://github.com/nag0ledu), [Manas](https://github.com/manasbrawlhalla), Zubin
-* **Simulation**: Elaish
+* **Simulation**: [Elaish](https://github.com/PilotNord)
 * **Vision**: [Nathan](https://github.com/tokutofu), [Gavin](https://github.com/gleehj07), [Kaiden](https://github.com/KaidenKarapogosian), [Zach](https://github.com/ZacharyC6220)
 
 ### General Programming Resources
