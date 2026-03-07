@@ -43,7 +43,7 @@ The 6220 software uses the following procedure for checking changes into the "**
      git checkout <Issue-specific-branch>
 ``` 
 ### 4. Do work on your "**Issue-specific-branch**" until you're ready to commit your changes.
-   * In VSCode, modify the source code and test your changes. 
+   * In VSCode, modify the source code and **TEST** your changes. 
 ### 5. Stage and commit your changes.  Make sure to only stage changes related to your Issue.
    * In VSCode, go to the TERMINAL window (bottom right) and do the following:
 ```
@@ -71,7 +71,8 @@ The 6220 software uses the following procedure for checking changes into the "**
 >    * Click on [`Create branch`] button.
 >    * Redo steps 3 through 6 using "**Issue-specific-branch-v2**".
 
-### 7. Unit test your changes.
+### 7. Re-test your code (if necessary)
+   * **IMPORTANT**: If you had to resolve merge conflicts in Step 6, **REBUILD** and **RE-TEST** your code!
 ### 8. Push your changes.
 ```
      git push
@@ -98,6 +99,51 @@ The 6220 software uses the following procedure for checking changes into the "**
 
 ***
 
+
+# Working on Your **Issue-specific-branch**
+
+## Updating your **issue-specific-branch**
+You should update your **Issue-specific-branch** if they have been out for a long time (1+ week), or if dev has new commits/changes.
+
+You can update it in two ways:
+1. Rebase, see step 6 in "Updating the dev branch".
+2. Merge
+You can merge by running the following lines of code, assuming you're on your feature branch
+```
+git fetch origin
+git merge origin/dev
+```
+For more detail in merging, checkout [this](https://www.youtube.com/watch?v=XX-Kct0PfFc) tutorial.
+
+### When to merge and when to rebase?
+   * Rebase if your branch isn't too diverged (different) from dev. Merge when you're in a hot mess.
+
+   * Merge is safer because it combines everything automatically and force you to look at things that doesn't combine.
+
+   * Rebase is less safe because it _overwrites_ your latest commit on top of dev and force you to look at things that it can't resolve.
+
+   * The benefit of rebase is that it looks more linear in the history, which is useful for debugging.
+
+**Note:** We try to avoid merging as much as possible, because with the amount of branches active, if we always do the safer merge, our history will be harder to trace.
+
+## Things to keep in mind when working on your **issue specific branch**
+1. Only change things that's related to your issue, if you see something's wrong (even if it's very tiny), make an issue
+> Reason: if you change things that doesn't need to be changed, e.g. naming in RobotContainer, rebasing/merging will be disastrous
+2. (Especially after you rebase) Don't touch other people's code, if you have any confusion, reach out to the person who changed them and make a new issue!
+You will see code that's new, don't change them.
+> Reason: You have work that dev doesn't have, and if you changed stuff that's not yours, it will make combining everything down the line a lot more complicated.
+
+## Best Practices for Preparing a Commit for a Pull Request
+1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune Elevator PID filter", not "Get robot working").
+2. **Stage intentionally** – Selectively stage files to control what’s included.
+3. **Test before committing** – Ensure your changes work and don’t break existing code.
+4. **Keep history clean** - Avoid committing debug/temporary code.  Consider squashing commits before merging.
+5. **Write clear, concise commit messages** – Use imperative mood (e.g., "Add PID filter to Elevator motor control", "Clean up comments in Constants.java").
+
+
+***
+
+
 # Collaborating on an "Issue-specific-branch"
 Sometimes, you may want to collaborate with other programmers on an "**Issue-specific-branch**". You can do this by pushing your changes, but not doing a pull request. Use the following procedure:
 
@@ -111,7 +157,7 @@ Sometimes, you may want to collaborate with other programmers on an "**Issue-spe
 ```
      git push
 ```
-### 3. Notify the other programmer(s) that the **Issue-specific-branch"** has been updated in GitHub.
+### 3. Notify the other programmer(s) that the **"Issue-specific-branch"** has been updated in GitHub.
 ### 4. Other programmers should do the following to get the latest updates from GitHub:
    * In VSCode, click the branch icon (in the lower left corner) and select the **"Issue-specific-branch"** in the drop down menu.
    * If the **"Issue-specific-branch"** isn't there, select the **dev** branch, then click on the "Refresh" icon (top left of window).  Then try to select the **"Issue-specific-branch"** again.
@@ -119,56 +165,12 @@ Sometimes, you may want to collaborate with other programmers on an "**Issue-spe
 
 ***
 
+
 # Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
 1. Perform **system test** with "**dev**" branch on the competition robot.
 2. If all tests pass, do a pull request to merge the "**dev**" branch into the "**main**" branch.
 3. Click on [`Merge commits`] to do the merge.
-
-
-***
-
-# Best Practices for Preparing a Commit for a Pull Request
-1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune Elevator PID filter", not "Get robot working").
-2. **Stage intentionally** – Selectively stage files to control what’s included.
-3. **Test before committing** – Ensure your changes work and don’t break existing code.
-4. **Keep history clean** - Avoid committing debug/temporary code.  Consider squashing commits before merging.
-5. **Write clear, concise commit messages** – Use imperative mood (e.g., "Add PID filter to Elevator motor control", "Clean up comments in Constants.java").
-
-
-***
-
-# Working on Your **Issue specific branch**
-## Updating your **issue specific branch**
-You should update your **issue specific branch** if they have been out for a long time (1+ week), or if dev has new commits/changes.
-
-You can update it in two ways:
-1. Rebase, see step 6 in "Upddating the dev branch".
-2. Merge
-You can merge by running the following lines of code, assuming you're on your feature branch
-```
-git fetch origin
-git merge origin/dev
-```
-For more detail in merging, checkout [this](https://www.youtube.com/watch?v=XX-Kct0PfFc) tutorial.
-
-### When to merge and when to rebase?
-Rebase if your branch isn't too diverged (different) from dev. Merge when you're in a hot mess.
-
-Merge is safer because it combines everything automatically and force you to look at things that doesn't combine.
-
-Rebase is less safe because it _overwrites_ your latest commit on top of dev and force you to look at things that it can't resolve.
-
-The benefit of rebase is that it looks more linear in the history, which is useful for debugging.
-
-**Note:** We try to avoid merging as much as possible, because with the amount of branchs active, if we always do the safer merge, our history will be harder to trace.
-
-## Things to keep in mind when working on your **issue specific branch**
-1. Only change things that's related to your issue, if you see something's wrong (even if it's very tiny), make an issue
-> Reason: if you change things that doesn't need to be changed, e.g. naming in RobotContainer, rebasing/merging will be disasterous
-2. (Especially after you rebase) Don't touch other people's code, if you have any confusion, reach out to the person who changed them and make a new issue!
-You will see code that's new, don't change them.
-> Reason: You have work that dev doesn't have, and if you chagned stuff that's not yours, it will make combining everything down the line a lot more complicated.
 
 
 ***
@@ -199,7 +201,7 @@ For more information you can watch [this video](https://youtu.be/lH3ZkwbVp5E?t=6
 > git reset --hard origin/<branch>
 > ```
 > Git reset --hard means to throw away _all _the staged local changes and make your local branch exactly match the remote branch.
-> Then they can run `git stash pop`to re-apply those changes and commit them if they want or keep working on it. They should be able to run `git push` without the `--force-with-lease" tag and resume their normal workflow.
+> Then they can run `git stash pop` to re-apply those changes and commit them if they want or keep working on it. They should be able to run `git push` without the `--force-with-lease" tag and resume their normal workflow.
 
 **To sum it up**: When you want to work on an issue, open it first, then create a branch. Before you want to start a pull request, _rebase_ dev branch on your local repo while on your feature branch (if dev is ahead), test it and make sure everything work, then start a pull request on github and _squash and merge_ your commits on to dev. This should prevent you from have to solve merge requests when you open a pull request.
 
