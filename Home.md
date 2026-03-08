@@ -7,6 +7,7 @@
 * **Intake**: [Alex](https://github.com/WarmCrispyYogurt), [Gavin](https://github.com/gleehj07)
 * **Shooter**: Zubin, [Logan](https://github.com/nag0ledu), [Manas](https://github.com/manasbrawlhalla)
 * **Simulation**: [Elaish](https://github.com/PilotNord)
+* **Swerve**: [Mason](https://github.com/jebkerman64), [Sam](https://github.com/SamJinLi)
 * **Vision**: [Nathan](https://github.com/tokutofu), [Gavin](https://github.com/gleehj07), [Kaiden](https://github.com/KaidenKarapogosian), [Zach](https://github.com/ZacharyC6220)
 
 ### General Programming Resources
