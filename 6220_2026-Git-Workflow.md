@@ -158,6 +158,11 @@ Sometimes, you may want to collaborate with other programmers on an "**Issue-spe
      git push
 ```
 ### 3. Notify the other programmer(s) that the **"Issue-specific-branch"** has been updated in GitHub.
+   * In Discord, use the **progress-updates** channel to report your work for the day.  Include:
+      * Where you pushed your changes
+      * Description of any git merging or rebasing activity
+      * What the status of the code is (what's working and not working)
+      * What work needs to be done
 ### 4. Other programmers should do the following to get the latest updates from GitHub:
    * In VSCode, click the branch icon (in the lower left corner) and select the **"Issue-specific-branch"** in the drop down menu.
    * If the **"Issue-specific-branch"** isn't there, select the **dev** branch, then click on the "Refresh" icon (top left of window).  Then try to select the **"Issue-specific-branch"** again.
