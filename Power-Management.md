@@ -27,3 +27,6 @@ NOTE: You can also do `.getMotorVoltage()` for TalonFXs or `.getBusVoltage()` fo
 3. Set the stator/stall current limit to 5-10amps below that max load depend on the mechanism.
 4. Test the current limit to make sure it have enough current to perform the task required
 NOTE: If current limit set too low, motor will be very "soft" and unable to perform the task to it's fullest, if the current limit is too high, motor will draw too much power causing brown outs.
+
+## Other resources
+Check out [this](https://docs.google.com/document/d/1qXhl_oSRuYUbB9WmUvxAIOXXm7uJ_A5L83a_QmzG70M/edit?usp=sharing) article on more information (mostly redundent but good AI summary)
