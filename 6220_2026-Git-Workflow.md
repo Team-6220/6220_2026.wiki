@@ -11,6 +11,8 @@ The "**main**" branch is meant to contain competition ready software.  The code 
 ## "dev" branch
 The "**dev**" branch is meant to contain working, **unit tested** code.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "**dev**" branch is updated by **unit testing** an **Issue specific branch**, then merging it to "**dev**" if all tests pass.
 
+**Note**: DO NOT put "placeholder files" inside dev -- just let the subteam leads make them inside the branch to avoid merge conflict down the road (they usually will not use your placeholder files anyways)
+
 ## Issue specific branches
 **Issue specific branches** are used to develop and test code changes.  These branches are also called "feature branches".  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "**dev**" branch, the code must be cleaned up and unit tested.
 
