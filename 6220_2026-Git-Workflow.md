@@ -55,23 +55,8 @@ The 6220 software uses the following procedure for checking changes into the "**
 - **NOTE**: If you want to stage all the changed files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git staging interactively.
 - **NOTE**: You should have good commit messages. For how to write good commit messages, look [here](https://github.com/Team-6220/6220_2025/wiki/Reference-%E2%80%90%E2%80%90-Git-commit-standards)
 
-### 6. Rebase your "**Issue-specific-branch**" (if necessary).
-   * If the "**dev**" branch has changed while you were working, then rebase your "**Issue-specific-branch**" first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
-```
-     git fetch origin
-     git rebase origin/dev
-```
-
-> ### If the rebase succeeds, go to step 7.  If the rebase fails and you're unsure how to do it, you can abort the rebase and create a new branch instead.
->    * In VSCode, go to the TERMINAL window (bottom right) and do the following to abort the rebase:
-> ```
->      git rebase --abort
-> ```
->    * In GitHub, open your Issue.
->    * Click on the gear symbol next to "Development" and then click on "**create a branch**".
->    * Add a version number to the suggested branch name (e.g. "**Issue-specific-branch-v2**").
->    * Click on [`Create branch`] button.
->    * Redo steps 3 through 6 using "**Issue-specific-branch-v2**".
+### 6. Update your "**Issue-specific-branch**" (if necessary).
+   * If the "**dev**" branch have _any_ changes (updates, etc.) while you were working, then you should [update your "**issue specific branch**"](https://github.com/Team-6220/6220_2026/wiki/6220_2026-Git-Workflow/_edit#updating-your-issue-specific-branch) before you keep working.
 
 ### 7. Re-test your code (if necessary)
    * **IMPORTANT**: If you had to resolve merge conflicts in Step 6, **REBUILD** and **RE-TEST** your code!
@@ -108,7 +93,22 @@ The 6220 software uses the following procedure for checking changes into the "**
 You should update your **Issue-specific-branch** if they have been out for a long time (1+ week), or if dev has new commits/changes.
 
 You can update it in two ways:
-1. Rebase, see step 6 in "Updating the dev branch".
+1. Rebase, click [here](https://www.youtube.com/watch?v=DkWDHzmMvyg&t=131s) for a tutorial on rebasing.
+```
+     git fetch origin
+     git rebase origin/dev
+```
+
+> ### If the rebase succeeds, keep working.  If the rebase fails and you're unsure how to do it, you can abort the rebase and create a new branch instead.
+>    * In VSCode, go to the TERMINAL window (bottom right) and do the following to abort the rebase:
+> ```
+>      git rebase --abort
+> ```
+>    * In GitHub, open your Issue.
+>    * Click on the gear symbol next to "Development" and then click on "**create a branch**".
+>    * Add a version number to the suggested branch name (e.g. "**Issue-specific-branch-v2**").
+>    * Click on [`Create branch`] button.
+>    * Redo steps 3 through 6 using "**Issue-specific-branch-v2**".
 2. Merge
 You can merge by running the following lines of code, assuming you're on your feature branch
 ```
@@ -118,20 +118,18 @@ git merge origin/dev
 For more detail in merging, checkout [this](https://www.youtube.com/watch?v=XX-Kct0PfFc) tutorial.
 
 ### When to merge and when to rebase?
-   * Rebase if your branch isn't too diverged (different) from dev. Merge when you're in a hot mess.
+   * If both touched the same file(s), then merge
+   * Otherwise, rebase is fine
 
-   * Merge is safer because it combines everything automatically and force you to look at things that doesn't combine.
 
-   * Rebase is less safe because it _overwrites_ your latest commit on top of dev and force you to look at things that it can't resolve.
-
-   * The benefit of rebase is that it looks more linear in the history, which is useful for debugging.
-
-**Note:** We try to avoid merging as much as possible, because with the amount of branches active, if we always do the safer merge, our history will be harder to trace.
+**Note:** If you rebase you're essentially OVERWRITING history (vs. merge you're COMBINING HISTORIES). Either case if you mess up the end result will be lost progress. However, when dealing with both touching the same file(s), merge will show merge conflict vs. rebase sometimes will sliently overwrite. Even if you merge MAKE SURE YOU CHECK EVERYTHING (under the source control, or access it by pressing ctrl + shift + g, then g)
+<img width="1920" height="720" alt="Where to look for merges" src="https://github.com/user-attachments/assets/222cbc2d-9f8b-407d-a7c7-78e08f21c6a4" />
+^ Where the list of merged/rebased stuff is
 
 ## Things to keep in mind when working on your **issue specific branch**
 1. Only change things that's related to your issue, if you see something's wrong (even if it's very tiny), make an issue
 > Reason: if you change things that doesn't need to be changed, e.g. naming in RobotContainer, rebasing/merging will be disastrous
-2. (Especially after you rebase) Don't touch other people's code, if you have any confusion, reach out to the person who changed them and make a new issue!
+2. (Especially after you merge/rebase) Don't touch other people's code, if you have any confusion, reach out to the person who changed them and make a new issue!
 You will see code that's new, don't change them.
 > Reason: You have work that dev doesn't have, and if you changed stuff that's not yours, it will make combining everything down the line a lot more complicated.
 
@@ -182,7 +180,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 
 ***
 
-# Notes
+# IMPORTANT Notes (Please read!!)
 
 **Important:** You _never_ want to rebase dev on to a feature branch if that branch had already been merged/squash and merged on to dev. That will cause you to have duplicated changes (see below for a quick demo). Make a new issue then make a new branch instead (it's a lot of work if you only missed 1 line but it prevents duplicated history)
 ```
