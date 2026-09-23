@@ -11,7 +11,7 @@
 * **Vision**: [Nathan](https://github.com/tokutofu), [Gavin](https://github.com/gleehj07), [Kaiden](https://github.com/KaidenKarapogosian), [Zach](https://github.com/ZacharyC6220)
 
 ### General Programming Resources
-* [Zero to Programming](https://github.com/Team-6220/6220_2025/wiki/Zero-to-Programming): Step-by-step guide to becoming a 6220 programmer
+* [Zero to Programming](https://github.com/Team-6220/6220_2026/wiki/Zero-to-Programming-(2026)): Step-by-step guide to becoming a 6220 programmer
 * [Git Workflow](https://github.com/Team-6220/6220_2026/wiki/6220_2026-Git-Workflow): Instructions for submitting code changes to the robot software.
 * [Unit Testing & Debug Logging](https://github.com/Team-6220/6220_2026/wiki/Unit-Testing-and-Debug-Logging): Guide to producing more reliable code
 * [WPILib](https://github.com/wpilibsuite): WPILib source code and documentation
