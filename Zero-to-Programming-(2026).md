@@ -1,4 +1,4 @@
-A Programmer, you want to be? Then follow the steps below and you will go from being a naive, young Padawan to an FRC Jedi!
+So you want to be an FRC programmer? Then follow the steps below and you'll be ready to roll!
 
 ## Step 1: Learn Java
 
