@@ -11,6 +11,7 @@ In VS code, copy the entirety of `.github` folder over and change:
 Note: codeowners gets notified for all the PRs I think
 2. Ask claude to bump the java versions of the yml files (yml files are the automated stuff that you can hook up on github for it to run I think and they run everytime you build for google-java style formatting).
 3. Ask claude to update all other stuff that I might've not covered here inside `.github`.
+4. Set up [dependency bumping](https://github.com/Team-6220/6220_2026/wiki/Dependency-bumping)
 
 Note: you might have to look and change build.gradle here and there for the `.github` stff so that whenever we build it runs spotless, the google-java formatter.
 
