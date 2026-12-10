@@ -21,6 +21,7 @@
 * [GitHub Co-Pilot](https://github.com/settings/education/benefits):  Students get GitHub's Co-Pilot AI assistant for FREE!  Apply here.
 
 ### Software Subsystem Resources
+* [Robot Code Tour](https://claude.ai/artifact/V3TssbykG5sK3X87jgU7QD#big-picture)
 * [Auto](https://github.com/Team-6220/6220_2026/wiki/Auto)
 * [Climber](https://github.com/Team-6220/6220_2026/wiki/Climber)
 * [Drive](https://github.com/Team-6220/6220_2026/wiki/Drive)
